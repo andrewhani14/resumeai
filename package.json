@@ -1,0 +1,31 @@
+{
+  "name": "resume-ai",
+  "version": "1.0.0",
+  "description": "AI-powered resume and cover letter generator SaaS",
+  "scripts": {
+    "setup": "./setup.sh",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && php artisan serve",
+    "install:all": "npm run install:frontend && npm run install:backend",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && composer install",
+    "build": "cd frontend && npm run build",
+    "test": "npm run test:frontend && npm run test:backend",
+    "test:frontend": "cd frontend && npm test",
+    "test:backend": "cd backend && php artisan test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "resume",
+    "cover-letter",
+    "ai",
+    "laravel",
+    "react",
+    "saas"
+  ],
+  "author": "ResumeAI Team",
+  "license": "MIT"
+} 
