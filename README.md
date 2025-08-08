@@ -2,8 +2,8 @@
 
 A modern SaaS application that helps job seekers create professional resumes and cover letters using AI. Built with Laravel (API) and React (frontend).
 
-[![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/resumeai)
-[![Deploy to Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/your-username/resumeai)
+[![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/andrewhani14/resumeai)
+[![Deploy to Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/andrewhani14/resumeai)
 
 ## 🚀 Live Demo
 
@@ -50,7 +50,7 @@ A modern SaaS application that helps job seekers create professional resumes and
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/resumeai.git
+git clone https://github.com/andrewhani14/resumeai.git
 cd resumeai
 ```
 
@@ -194,7 +194,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Documentation**: [https://docs.resumeai.com](https://docs.resumeai.com)
 - **Email**: support@resumeai.com
-- **Issues**: [GitHub Issues](https://github.com/your-username/resumeai/issues)
+- **Issues**: [GitHub Issues](https://github.com/andrewhani14/resumeai/issues)
 - **Discord**: [Join our community](https://discord.gg/resumeai)
 
 ## 🙏 Acknowledgments
@@ -207,11 +207,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📊 Project Status
 
-![GitHub stars](https://img.shields.io/github/stars/your-username/resumeai)
-![GitHub forks](https://img.shields.io/github/forks/your-username/resumeai)
-![GitHub issues](https://img.shields.io/github/issues/your-username/resumeai)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/your-username/resumeai)
-![GitHub license](https://img.shields.io/github/license/your-username/resumeai)
+![GitHub stars](https://img.shields.io/github/stars/andrewhani14/resumeai)
+![GitHub forks](https://img.shields.io/github/forks/andrewhani14/resumeai)
+![GitHub issues](https://img.shields.io/github/issues/andrewhani14/resumeai)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/andrewhani14/resumeai)
+![GitHub license](https://img.shields.io/github/license/andrewhani14/resumeai)
 
 ---
 
